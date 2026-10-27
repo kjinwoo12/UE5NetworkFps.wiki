@@ -2,9 +2,6 @@
 
 언리얼 엔진 5로 만드는 **1인칭 5 vs 5 히어로 슈터**(화물 운송 모드)의 기획 문서 모음입니다.
 
-- 저장소: https://github.com/kjinwoo12/UE5NetworkFps
-- 개발 일지: https://duplicated.tistory.com/134 (1인칭 무기), https://duplicated.tistory.com/135 (회귀 검사)
-
 ## 처음 왔다면
 
 | 역할 | 읽는 순서 |
