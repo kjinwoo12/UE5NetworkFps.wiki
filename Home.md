@@ -59,4 +59,4 @@
 | 기술 | [[기술 설계|Technical-Design]] | 확정 |
 | 협업 | [[네이밍 규칙|Naming-Conventions]] | 초안 |
 | 협업 | [[마일스톤과 작업 목록|Milestones-and-Tasks]] | 초안 |
-| 협업 | [[온보딩 가이드|Onboarding]] | 확정 |
+| 협업 | [[온보딩 가이드|Onboarding]] | 초안 |

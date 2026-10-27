@@ -61,8 +61,4 @@ Lyra(Epic) 관례를 따릅니다. 이름은 영어, 단어는 PascalCase, 구�
 
 ## 5. Git
 
-| 대상 | 규칙 |
-|---|---|
-| 브랜치 | `feature/<이름>`(기능), `docs/<이름>`(문서), `art/<이름>`(아트) [검토 대기], `level/<이름>`(레벨) [검토 대기], `fix/<이름>`(버그) |
-| 커밋 메시지 | `<종류>: <요약>` 영어 명령형. 종류: `feat`, `fix`, `docs`, `art`, `level`, `chore`, `test` |
-| 예 | `art: Add assault hero base mesh`, `level: Block out payload map section 1` |
+【미정】 브랜치 이름, 커밋 메시지 규칙은 팀 협업 방식과 함께 정합니다. → [[기획자가 정할 것|Planner-Decisions]] 24번
