@@ -31,7 +31,6 @@
    ```
    git clone https://github.com/kjinwoo12/UE5NetworkFps.git
    ```
-   저장소가 커서 처음 받는 데 시간이 걸립니다.
 2. `UE5NetworkFps.uproject`를 더블클릭합니다. "모듈을 다시 빌드할까요?" 창이 뜨면 **예**를 누릅니다(수 분~수십 분).
    - 빌드가 실패하면 `.uproject` 우클릭 → *Generate Visual Studio project files* → `.sln`을 열고 `Development Editor` / `Win64`로 빌드합니다.
 3. 에디터가 열리면 콘텐츠 브라우저 설정에서 **Show Plugin Content**를 켭니다(게임 에셋 대부분이 `FpsCore`, `FpsMaps` 플러그인 안에 있습니다).
@@ -64,7 +63,7 @@ main 최신 받기 → 브랜치 만들기 → 작업·커밋 → 브랜치 푸�
 ### 바이너리 에셋 주의
 
 - `.uasset`, `.umap`은 바이너리라 **두 사람이 같은 파일을 동시에 고치면 합칠 수 없습니다.** 공용 에셋(공용 애님 BP, 히어로 섀시, 공용 맵)을 고치기 전에 채널에 먼저 알립니다. 【파일 잠금 방식 미정】
-- GitHub는 100MB가 넘는 파일을 받지 않습니다. 큰 텍스처·사운드 원본은 저장소에 넣지 않고, 엔진에 들어가는 크기로 줄여 넣습니다.
+- GitHub는 100MB가 넘는 파일을 받지 않습니다. lfs 사용은 일정 크기 이상부터는 유료이므로, 큰 텍스처·사운드 원본은 저장소에 넣지 않고, 엔진에 들어가는 크기로 줄여 넣습니다.
 - 원본 작업 파일(.blend, .spp, .psd 등)은 저장소 밖에 둡니다. 【공유 위치 미정】
 - `Saved/`, `Intermediate/`, `Binaries/`, `DerivedDataCache/`는 커밋하지 않습니다(`.gitignore`에 있음).
 
