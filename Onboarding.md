@@ -23,17 +23,20 @@
 | Git | Git for Windows. GUI가 편하면 GitHub Desktop 또는 Fork |
 | Git LFS | 【미정】 도입하면 설치 필요 ([[기획자가 정할 것|Planner-Decisions]] 21번) |
 | 디스크 | 여유 100GB 이상 권장 (저장소 + 엔진 + 빌드 캐시) |
-| GitHub 계정 | 저장소 협업자로 초대받아야 푸시할 수 있습니다 |
+| GitHub 계정 | 팀 레포를 Fork하고 PR을 올릴 때 필요합니다 |
 
 ## 3. 받아서 열기
 
-1. 저장소를 받습니다.
+1. GitHub에서 팀 레포(https://github.com/kjinwoo12/UE5NetworkFps)를 Fork합니다. 팀 레포는 나중에 GitHub 조직으로 옮기며, 그때 주소가 바뀝니다.
+2. 자기 Fork를 받고, 팀 레포를 upstream으로 등록합니다.
    ```
-   git clone https://github.com/kjinwoo12/UE5NetworkFps.git
+   git clone https://github.com/<내 계정>/UE5NetworkFps.git
+   cd UE5NetworkFps
+   git remote add upstream https://github.com/kjinwoo12/UE5NetworkFps.git
    ```
-2. `UE5NetworkFps.uproject`를 더블클릭합니다. "모듈을 다시 빌드할까요?" 창이 뜨면 **예**를 누릅니다(수 분~수십 분).
+3. `UE5NetworkFps.uproject`를 더블클릭합니다. "모듈을 다시 빌드할까요?" 창이 뜨면 **예**를 누릅니다(수 분~수십 분).
    - 빌드가 실패하면 `.uproject` 우클릭 → *Generate Visual Studio project files* → `.sln`을 열고 `Development Editor` / `Win64`로 빌드합니다.
-3. 에디터가 열리면 콘텐츠 브라우저 설정에서 **Show Plugin Content**를 켭니다(게임 에셋 대부분이 `FpsCore`, `FpsMaps` 플러그인 안에 있습니다).
+4. 에디터가 열리면 콘텐츠 브라우저 설정에서 **Show Plugin Content**를 켭니다(게임 에셋 대부분이 `FpsCore`, `FpsMaps` 플러그인 안에 있습니다).
 
 ## 4. 실행해 보기
 
@@ -50,9 +53,34 @@
 
 ## 5. 작업 공유와 합치기
 
-【미정】 팀 협업 방식(브랜치를 쓸지, 작업을 어떻게 공유·확인하고 main에 합칠지, 커밋 메시지 규칙)은 아직 정하지 않았습니다.
+### 할 일과 결정
 
-그 전까지 결과물은 캡처와 함께 메인테이너에게 보내 주세요.
+- 작업과 의사 결정은 GitHub [Issues](https://github.com/kjinwoo12/UE5NetworkFps/issues)로 만듭니다. 이슈를 만들 때 "작업" 또는 "의사 결정" 템플릿을 고릅니다.
+- 진행 상황은 [Projects 보드](https://github.com/users/kjinwoo12/projects/4)(Todo / In Progress / Done)에서 봅니다.
+- 로드맵은 [마일스톤](https://github.com/kjinwoo12/UE5NetworkFps/milestones)(M0~M5)으로 관리합니다.
+
+### 스크럼
+
+주 1회 스크럼에서 각자 Done, Todo, Issue를 공유합니다. 기록은 [Discussions](https://github.com/kjinwoo12/UE5NetworkFps/discussions)에 남깁니다. 요일과 시간은 【미정】(팀원이 모이면 정함).
+
+### 브랜치와 PR
+
+브랜치는 git flow로 관리합니다.
+
+| 브랜치 | 용도 |
+|---|---|
+| `main` | 배포 |
+| `develop` | 다음 배포를 모으는 곳 |
+| `feature/<이름>` | 기능 작업 |
+| `release/<버전>` | 배포 준비 |
+| `hotfix/<이름>` | 배포 후 긴급 수정 |
+
+1. 자기 Fork 안에서는 브랜치를 자유롭게 씁니다.
+2. 작업이 끝나면 팀 레포의 해당 `feature/<이름>` 브랜치로 PR을 올립니다.
+3. `feature/*`를 `develop`에 합치는 것은 메인테이너가 합니다.
+4. 팀 레포의 최신 내용은 `git fetch upstream`으로 받아 자기 브랜치에 합칩니다.
+
+커밋 메시지 규칙은 【미정】입니다.
 
 ### 바이너리 에셋 주의
 
@@ -68,4 +96,4 @@
 ## 7. 질문은
 
 - 기획 문서에서 이해가 안 되거나 사양과 다르게 해야 할 이유가 있으면, 고치기 전에 먼저 물어봅니다.
-- 소통 채널: 【미정】 (추천: 디스코드, 주 1회 온라인 회의)
+- 소통 채널: 【미정】. 주 1회 스크럼은 5장을 보세요.
