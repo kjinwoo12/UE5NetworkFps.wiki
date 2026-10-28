@@ -36,7 +36,7 @@
    ```
 3. `UE5NetworkFps.uproject`를 더블클릭합니다. "모듈을 다시 빌드할까요?" 창이 뜨면 **예**를 누릅니다(수 분~수십 분).
    - 빌드가 실패하면 `.uproject` 우클릭 → *Generate Visual Studio project files* → `.sln`을 열고 `Development Editor` / `Win64`로 빌드합니다.
-4. 에디터가 열리면 콘텐츠 브라우저 설정에서 **Show Plugin Content**를 켭니다(게임 에셋 대부분이 `FpsCore`, `FpsMaps` 플러그인 안에 있습니다).
+4. 에디터가 열리면 콘텐츠 브라우저 설정에서 **Show Plugin Content**를 켭니다(히어로·맵 에셋은 `FpsCore`, `FpsMaps` 플러그인 안에 있습니다). 무기 에셋은 `Content/FpsWeapons/`, 1인칭 애님 블루프린트와 컨트롤 릭은 `Content/Characters/Heroes/Mannequin/`에 있습니다.
 
 ## 4. 실행해 보기
 
@@ -45,7 +45,7 @@
 | `L_FpsFiringRange_WP` | `FpsMaps/Maps/` | 사격장. 1인칭, 사격, 정조준 확인 |
 | `L_FpsRigTest` | `FpsMaps/Maps/` | 평지. 치수 실측, 애니메이션 1인칭 확인 |
 
-레벨을 열고 **Play**를 누릅니다. 조작: WASD 이동, 마우스 시점, 좌클릭 사격, 우클릭 정조준, Space 점프, Ctrl 앉기.
+레벨을 열고 **Play**를 누릅니다(FPS Experience로 들어가야 1인칭이 적용됩니다). 조작: WASD 이동, 마우스 시점, 좌클릭 사격, 우클릭 정조준, Space 점프, Ctrl 앉기, Left Shift 대시(히어로 스킬로 교체 예정).
 
 **애니메이터·캐릭터 아티스트:** 새 애니메이션이나 메시는 반드시 플레이 중 1인칭 화면에서 확인합니다. 3인칭 미리보기에서 괜찮아도 1인칭(눈 위치)에서 손·팔·목이 이상할 수 있습니다. 아래를 끝까지 내려다보고, 걷고, 정조준까지 해 봅니다.
 
@@ -61,7 +61,7 @@
 
 ### 스크럼
 
-주 1회 스크럼에서 각자 Done, Todo, Issue를 공유합니다. 기록은 [Discussions](https://github.com/kjinwoo12/UE5NetworkFps/discussions)에 남깁니다. 요일과 시간은 【미정】(팀원이 모이면 정함).
+주 1회 스크럼에서 각자 Done, Todo, Issue를 공유합니다. 기록은 [Discussions](https://github.com/kjinwoo12/UE5NetworkFps/discussions)의 General 카테고리에 남깁니다. 요일과 시간은 【미정】(팀원이 모이면 정함).
 
 ### 브랜치와 PR
 
